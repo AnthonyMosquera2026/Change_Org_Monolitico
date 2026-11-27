@@ -1,0 +1,126 @@
+:root {
+    --bs-primary: #DC3545;
+    --bs-primary-rgb: 220, 53, 69;
+    --bs-primary-bg-subtle: #F8D7DA;
+    --bs-primary-border-subtle: #F1AEB5;
+    --bs-primary-text-emphasis: #58151C;
+    --bs-link-color-rgb: 220, 53, 69;
+    --bs-link-hover-color-rgb: 176, 42, 55;
+}
+
+.navbar-light {
+    --bs-navbar-color: rgba(0, 0, 0, .55);
+    --bs-navbar-hover-color: rgba(0, 0, 0, .7);
+    --bs-navbar-active-color: rgba(0, 0, 0, .9);
+}
+
+.btn-primary {
+    --bs-btn-bg: #DC3545;
+    --bs-btn-border-color: #DC3545;
+    --bs-btn-hover-bg: #BB2D3B;
+    --bs-btn-hover-border-color: #B02A37;
+    --bs-btn-active-bg: #B02A37;
+    --bs-btn-active-border-color: #A52834;
+    --bs-btn-disabled-bg: #DC3545;
+    --bs-btn-disabled-border-color: #DC3545;
+    --bs-btn-focus-shadow-rgb: 225, 83, 97;
+}
+
+.nav-pills {
+    --bs-nav-pills-link-active-bg: #DC3545;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    border-color: #DC3545;
+    box-shadow: 0 0 0 .25rem rgba(220, 53, 69, .25);
+}
+
+.form-check-input:checked {
+    background-color: #DC3545;
+    border-color: #DC3545;
+}
+
+.degradado-portada {
+    background: linear-gradient(90deg, #E8F1FF 0%, #FFFFF0 100%);
+}
+
+.burbuja {
+    width: 100%;
+    max-width: 13rem;
+    transition: filter .2s ease, transform .2s ease;
+}
+
+.burbuja:hover,
+.burbuja:focus-visible {
+    filter: drop-shadow(0 .5rem 1rem rgba(13, 110, 253, .55));
+    transform: translateY(-.25rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .burbuja {
+        transition: none;
+    }
+}
+
+.barra-roja {
+    width: 2.25rem;
+    height: .25rem;
+    border-radius: 1rem;
+}
+
+.titulo-peticion {
+    font-size: 2rem;
+    font-weight: 700;
+    resize: none;
+}
+
+.editor-causa {
+    min-height: 16rem;
+    overflow-y: auto;
+}
+
+.editor-causa:focus {
+    border-color: #4361EE;
+    box-shadow: 0 0 0 .15rem rgba(67, 97, 238, .25);
+}
+
+.editor-causa img {
+    max-width: 100%;
+    height: auto;
+}
+
+.banner-borrador {
+    background: linear-gradient(90deg, #0840C4, #1A5CFF);
+}
+
+.btn-amarillo {
+    --bs-btn-bg: #FFE000;
+    --bs-btn-border-color: #FFE000;
+    --bs-btn-color: #212529;
+    --bs-btn-hover-bg: #F2D400;
+    --bs-btn-hover-border-color: #F2D400;
+    --bs-btn-hover-color: #212529;
+    --bs-btn-active-bg: #E6C900;
+    --bs-btn-active-border-color: #E6C900;
+    --bs-btn-active-color: #212529;
+}
+
+.alcance {
+    --bs-btn-bg: #fff;
+    --bs-btn-border-color: transparent;
+    --bs-btn-hover-bg: #fff;
+    --bs-btn-hover-border-color: #FFB400;
+    --bs-btn-active-bg: #fff;
+    --bs-btn-active-border-color: #FFB400;
+    --bs-btn-active-color: #212529;
+}
+
+.alcance i {
+    color: #8A8F98;
+}
+
+.btn-check:checked + .alcance i {
+    color: #F59F00;
+}
