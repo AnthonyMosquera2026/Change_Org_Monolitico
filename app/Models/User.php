@@ -46,4 +46,17 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    public function peticiones(){
+        return $this->hasMany(Peticione::class);
+    }
+
+    public function categorias(){
+        return $this->belongsToMany(Categoria::class);
+    }
+
+    public function firmas()
+    {
+        return $this->belongsToMany(Peticione::class);
+    }
 }
